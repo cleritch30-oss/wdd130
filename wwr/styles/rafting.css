@@ -5,15 +5,15 @@
 }
 
 :root {
-    --primary-color: #250531;
+    --primary-color: #1b4332;
     /* forest green */
-    --secondary-color: #b67fcf;
+    --secondary-color: #e9d8a6;
     /* warm sand */
-    --accent1-color: #34345e;
+    --accent1-color: #1d3557;
     /* dark slate blue */
-    --accent2-color: rgb(145, 110, 131);
+    --accent2-color: #f4d35e;
     /* light golden yellow */
-    --band-color: #af90ab;
+    --band-color: #d8e2dc;
     /* header / footer background */
     --heading-font: "Times New Roman", Georgia, serif;
     --body-font: Arial, Helvetica, sans-serif;
